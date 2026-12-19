@@ -8,6 +8,14 @@
 
 // TODO (Part 1): bring in what you need from react-router to define
 //   routes. Docs: https://reactrouter.com/start/declarative/routing
+
+import { Routes, route } from "react-router";
+import { Home } from "./pages/Home.jsx";
+import { Navbar } from "./components/Navbar.jsx";
+import { QuoteDetail } from "./pages/QuoteDetail.jsx";
+import { AddQuote } from "./pages/AddQuote.jsx";
+import { NotFound } from "./pages/NotFound.jsx";
+
 // TODO (Part 2): bring in the Navbar component
 // TODO (Part 1): bring in the Home page
 // TODO (Part 3): bring in the QuoteDetail page
@@ -19,6 +27,13 @@ function AppRoutes() {
     <>
       {/* TODO (Part 2): render the navbar here, above your routes,
           so it shows no matter which page is active */}
+
+      <Navbar />
+
+      <Routes>
+        <Route index element={<Home />} />
+        <Route index element={<AddQuote />} />
+      </Routes>
 
       {/*
         TODO: define your routes below.
@@ -39,7 +54,7 @@ function AppRoutes() {
         Docs: https://reactrouter.com/start/declarative/routing
       */}
     </>
-  )
+  );
 }
 
-export default AppRoutes
+export default AppRoutes;

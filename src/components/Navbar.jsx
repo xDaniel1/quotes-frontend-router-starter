@@ -9,9 +9,13 @@
 //   it's the active route. Docs:
 //   https://reactrouter.com/start/declarative/navigating#navlink
 
+//import { Navbar } from "react-router";
+
 function Navbar() {
   return (
     <nav className="navbar">
+      <NavLink to="/">Home</NavLink>
+      <NavLink to="/quotes/new">Add Quote</NavLink>
       {/* TODO (Part 2): a link to the home page */}
       {/* TODO (Part 2): a link to the add-quote page */}
       {/*
@@ -23,7 +27,7 @@ function Navbar() {
         or color).
       */}
     </nav>
-  )
+  );
 }
 
-export default Navbar
+export default Navbar;
